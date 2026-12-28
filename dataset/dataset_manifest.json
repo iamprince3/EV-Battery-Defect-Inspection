@@ -1,0 +1,458 @@
+{
+  "scope": "Synthetic geometry, not camera or real-world detector validation",
+  "seed": 20261228,
+  "validate_only": false,
+  "structure": {
+    "cells": 96,
+    "submodules": [
+      24,
+      24,
+      24,
+      24
+    ],
+    "bolts": 32,
+    "minimum_cell_pitch_m": 0.027999997463542852,
+    "sample_resolution": [
+      640,
+      640
+    ],
+    "samples": 32
+  },
+  "device": {
+    "requested": "OPTIX",
+    "selected": "CPU",
+    "device_names": [],
+    "reason": "OptiX unavailable: TypeError: bpy_struct: item.attr = val: enum \"OPTIX\" not found in ('NONE', 'CUDA', 'HIP')",
+    "denoising_requested": true,
+    "denoising_enabled": false,
+    "denoising_fallback_reason": "No CPU denoiser enum exposed by this Blender build"
+  },
+  "classes": [
+    "thermal_defect",
+    "loose_bolt"
+  ],
+  "missing_convention": "Class 1 missing_expected_seat: expected nominal bolt/visible seat region, never a claim of visible missing bolt",
+  "samples": [
+    {
+      "index": 0,
+      "attempts": 1,
+      "image": "images/battery_000000.png",
+      "label": "labels/battery_000000.txt",
+      "camera_location": [
+        -0.001875189016573131,
+        -0.09568364173173904,
+        0.7245254516601562
+      ],
+      "camera_rotation": [
+        0.1391085982322693,
+        -9.90527926347795e-09,
+        -0.019595293328166008
+      ],
+      "lens_mm": 45.733543395996094,
+      "lights_w": [
+        3.977980613708496,
+        2.9386143684387207,
+        4.431753158569336
+      ],
+      "annotations": [
+        {
+          "class_id": 0,
+          "object_id": 54,
+          "module": 3,
+          "variant": "thermal_burn",
+          "box": [
+            0.18742381036281586,
+            0.4007912278175354,
+            0.07058432698249817,
+            0.06636190414428711
+          ]
+        },
+        {
+          "class_id": 0,
+          "object_id": 27,
+          "module": 2,
+          "variant": "thermal_burn",
+          "box": [
+            0.71897092461586,
+            0.706916093826294,
+            0.06428724527359009,
+            0.04405856132507324
+          ]
+        },
+        {
+          "class_id": 0,
+          "object_id": 5,
+          "module": 1,
+          "variant": "thermal_burn",
+          "box": [
+            0.44906283915042877,
+            0.7122339308261871,
+            0.045605748891830444,
+            0.044656991958618164
+          ]
+        },
+        {
+          "class_id": 1,
+          "object_id": 1,
+          "variant": "missing_expected_seat",
+          "box": [
+            0.47299155592918396,
+            0.7126753032207489,
+            0.020156025886535645,
+            0.020505785942077637
+          ]
+        },
+        {
+          "class_id": 1,
+          "object_id": 17,
+          "variant": "missing_expected_seat",
+          "box": [
+            0.4684009552001953,
+            0.43319565057754517,
+            0.019551217555999756,
+            0.01980459690093994
+          ]
+        },
+        {
+          "class_id": 1,
+          "object_id": 23,
+          "variant": "missing_expected_seat",
+          "box": [
+            0.46557196974754333,
+            0.272815465927124,
+            0.020414531230926514,
+            0.023005962371826172
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "attempts": 1,
+      "image": "images/battery_000001.png",
+      "label": "labels/battery_000001.txt",
+      "camera_location": [
+        0.001716410624794662,
+        -0.08450166881084442,
+        0.7367652654647827
+      ],
+      "camera_rotation": [
+        0.12088397890329361,
+        -3.777650636749286e-09,
+        0.020309360697865486
+      ],
+      "lens_mm": 45.657142639160156,
+      "lights_w": [
+        4.318356037139893,
+        2.7202863693237305,
+        4.324050426483154
+      ],
+      "annotations": [
+        {
+          "class_id": 0,
+          "object_id": 78,
+          "module": 4,
+          "variant": "thermal_burn",
+          "box": [
+            0.5544683039188385,
+            0.39746710658073425,
+            0.04379802942276001,
+            0.06352835893630981
+          ]
+        },
+        {
+          "class_id": 0,
+          "object_id": 16,
+          "module": 1,
+          "variant": "thermal_burn",
+          "box": [
+            0.39275096356868744,
+            0.5989657938480377,
+            0.050601810216903687,
+            0.044991493225097656
+          ]
+        },
+        {
+          "class_id": 1,
+          "object_id": 9,
+          "variant": "loose_tilted",
+          "box": [
+            0.8556348383426666,
+            0.7170315831899643,
+            0.024413883686065674,
+            0.020161718130111694
+          ]
+        },
+        {
+          "class_id": 1,
+          "object_id": 6,
+          "variant": "missing_expected_seat",
+          "box": [
+            0.14522230625152588,
+            0.5367799699306488,
+            0.023908793926239014,
+            0.020620524883270264
+          ]
+        },
+        {
+          "class_id": 1,
+          "object_id": 13,
+          "variant": "loose_tilted",
+          "box": [
+            0.854396790266037,
+            0.6061286926269531,
+            0.02463287115097046,
+            0.019709110260009766
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "attempts": 1,
+      "image": "images/battery_000002.png",
+      "label": "labels/battery_000002.txt",
+      "camera_location": [
+        0.00391031289473176,
+        -0.08373678475618362,
+        0.727230966091156
+      ],
+      "camera_rotation": [
+        0.12155484408140182,
+        -4.477657356005693e-09,
+        0.04666377604007721
+      ],
+      "lens_mm": 45.50830078125,
+      "lights_w": [
+        4.106322765350342,
+        2.404496192932129,
+        4.589319705963135
+      ],
+      "annotations": [
+        {
+          "class_id": 0,
+          "object_id": 49,
+          "module": 3,
+          "variant": "thermal_burn",
+          "box": [
+            0.24404586851596832,
+            0.43397796154022217,
+            0.06697902083396912,
+            0.061923980712890625
+          ]
+        },
+        {
+          "class_id": 0,
+          "object_id": 18,
+          "module": 1,
+          "variant": "thermal_burn",
+          "box": [
+            0.18477217108011246,
+            0.5355472266674042,
+            0.07393451035022736,
+            0.05249977111816406
+          ]
+        },
+        {
+          "class_id": 0,
+          "object_id": 52,
+          "module": 3,
+          "variant": "thermal_burn",
+          "box": [
+            0.39785531163215637,
+            0.44106656312942505,
+            0.05083745718002319,
+            0.061272621154785156
+          ]
+        },
+        {
+          "class_id": 0,
+          "object_id": 67,
+          "module": 3,
+          "variant": "thermal_burn",
+          "box": [
+            0.2548750564455986,
+            0.2844953238964081,
+            0.06488503515720367,
+            0.07543760538101196
+          ]
+        },
+        {
+          "class_id": 0,
+          "object_id": 69,
+          "module": 3,
+          "variant": "thermal_burn",
+          "box": [
+            0.3559001535177231,
+            0.2890832722187042,
+            0.05443868041038513,
+            0.07502919435501099
+          ]
+        },
+        {
+          "class_id": 1,
+          "object_id": 10,
+          "variant": "missing_expected_seat",
+          "box": [
+            0.5233030915260315,
+            0.6570515334606171,
+            0.02076089382171631,
+            0.020537137985229492
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "attempts": 1,
+      "image": "images/battery_000003.png",
+      "label": "labels/battery_000003.txt",
+      "camera_location": [
+        -0.005774232093244791,
+        -0.08627872169017792,
+        0.7654095888137817
+      ],
+      "camera_rotation": [
+        0.11880657076835632,
+        -1.0923152160557947e-08,
+        -0.06682568043470383
+      ],
+      "lens_mm": 45.34894943237305,
+      "lights_w": [
+        3.896469831466675,
+        2.73164963722229,
+        5.176741123199463
+      ],
+      "annotations": [
+        {
+          "class_id": 0,
+          "object_id": 59,
+          "module": 3,
+          "variant": "thermal_burn",
+          "box": [
+            0.44357259571552277,
+            0.40460455417633057,
+            0.04364845156669617,
+            0.06139814853668213
+          ]
+        },
+        {
+          "class_id": 0,
+          "object_id": 31,
+          "module": 2,
+          "variant": "thermal_burn",
+          "box": [
+            0.6103964745998383,
+            0.6393600553274155,
+            0.05045849084854126,
+            0.041585952043533325
+          ]
+        },
+        {
+          "class_id": 0,
+          "object_id": 68,
+          "module": 3,
+          "variant": "thermal_burn",
+          "box": [
+            0.2941977083683014,
+            0.3199675977230072,
+            0.057058751583099365,
+            0.06866568326950073
+          ]
+        },
+        {
+          "class_id": 1,
+          "object_id": 18,
+          "variant": "loose_tilted",
+          "box": [
+            0.160085991024971,
+            0.408622145652771,
+            0.02458438277244568,
+            0.022137880325317383
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "attempts": 1,
+      "image": "images/battery_000004.png",
+      "label": "labels/battery_000004.txt",
+      "camera_location": [
+        -0.002994176233187318,
+        -0.10432830452919006,
+        0.7535324692726135
+      ],
+      "camera_rotation": [
+        0.14544495940208435,
+        2.42842079778427e-10,
+        -0.02869168482720852
+      ],
+      "lens_mm": 45.07566452026367,
+      "lights_w": [
+        4.169009208679199,
+        2.9550774097442627,
+        5.7903594970703125
+      ],
+      "annotations": [
+        {
+          "class_id": 0,
+          "object_id": 39,
+          "module": 2,
+          "variant": "thermal_burn",
+          "box": [
+            0.7031983435153961,
+            0.5909703820943832,
+            0.05904346704483032,
+            0.04723873734474182
+          ]
+        },
+        {
+          "class_id": 0,
+          "object_id": 80,
+          "module": 4,
+          "variant": "thermal_burn",
+          "box": [
+            0.6444697678089142,
+            0.39671507477760315,
+            0.05179959535598755,
+            0.0641288161277771
+          ]
+        },
+        {
+          "class_id": 1,
+          "object_id": 8,
+          "variant": "loose_tilted",
+          "box": [
+            0.5357610285282135,
+            0.6980821192264557,
+            0.019296228885650635,
+            0.01940751075744629
+          ]
+        },
+        {
+          "class_id": 1,
+          "object_id": 24,
+          "variant": "loose_tilted",
+          "box": [
+            0.5272355675697327,
+            0.43431663513183594,
+            0.018679261207580566,
+            0.020677685737609863
+          ]
+        },
+        {
+          "class_id": 1,
+          "object_id": 18,
+          "variant": "missing_expected_seat",
+          "box": [
+            0.16301660984754562,
+            0.3938426971435547,
+            0.022134438157081604,
+            0.021129131317138672
+          ]
+        }
+      ]
+    }
+  ]
+}

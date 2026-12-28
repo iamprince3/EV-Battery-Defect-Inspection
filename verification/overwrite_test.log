@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+    if __name__=="__main__":main()
+                            ~~~~^^
+    report=generate_dataset(args.num_images,args.output_dir,args.seed,args.validate_only)
+    if (root/"images"/(n+".png")).exists() or (root/"labels"/(n+".txt")).exists():raise FileExistsError(f"Refusing existing output {n}; choose a fresh directory")
+                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileExistsError: Refusing existing output battery_000000; choose a fresh directory
+
+Error: script failed, file: 'ev-battery-inspection/EV_Battery_YOLOv8.py', exiting.
+Blender 4.3.2
+
+Blender quit

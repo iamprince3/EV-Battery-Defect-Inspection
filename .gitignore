@@ -1,0 +1,4 @@
+sample_run/
+*.blend1
+__pycache__/
+.env*

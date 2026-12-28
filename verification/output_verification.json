@@ -1,0 +1,62 @@
+{
+  "image_count": 5,
+  "label_count": 5,
+  "verified_box_count": 26,
+  "class_counts": {
+    "0": 15,
+    "1": 11
+  },
+  "variants": {
+    "thermal_burn": 15,
+    "missing_expected_seat": 6,
+    "loose_tilted": 5
+  },
+  "per_image": [
+    {
+      "sample": "battery_000000",
+      "counts": {
+        "0": 3,
+        "1": 3
+      },
+      "image_sha256": "50aaad6aa52fc84e83684d43a2423779068f28e6885777c43b14cc55d8cd0056",
+      "label_sha256": "a712dca8ada86e6c880dc3e900067b3bb3f26cb51ef6c7888d40ba55132de035"
+    },
+    {
+      "sample": "battery_000001",
+      "counts": {
+        "0": 2,
+        "1": 3
+      },
+      "image_sha256": "1a23b8dab65ed7763b7a54f55f9dc42a693a3d8e0fb26e06e7a63759d95e5402",
+      "label_sha256": "c746275f7f54c1dd56c607d3045a96aee563584a01c3c226506097fa99ef1256"
+    },
+    {
+      "sample": "battery_000002",
+      "counts": {
+        "0": 5,
+        "1": 1
+      },
+      "image_sha256": "b110e12d546316dd704a4331e3437faf9b6db5eb0bad08eb97ac4ab8a0590433",
+      "label_sha256": "145269f52b08ffe10538c2143e8ece5edadf612a89732b97971bcf6c1c09f08d"
+    },
+    {
+      "sample": "battery_000003",
+      "counts": {
+        "0": 3,
+        "1": 1
+      },
+      "image_sha256": "9bc7382f8c1797b353961d3efa2829eb1e3ac523f8987bedce773f24f0a424c8",
+      "label_sha256": "2c1ef8cd1a29cca67a32e1a20968969949bcb229130514cf06e88984c39c9ed4"
+    },
+    {
+      "sample": "battery_000004",
+      "counts": {
+        "0": 2,
+        "1": 3
+      },
+      "image_sha256": "45578a5a1eef16a173480e6599715e3f94ef03045e74c33e21b3e279173ad39d",
+      "label_sha256": "74dd9605e92cc355bfcbbec64444e0f35c1f335c9cd017f6b7ae371258d7893f"
+    }
+  ],
+  "scope": "Independent PNG decode/dimensions, normalized label validation, manifest cross-check, QA overlays. Visual inspection separately required."
+}

@@ -1,0 +1,4 @@
+REOPEN_QA {"exact active working scene": {"pass": true, "observed": "EV_BATTERY_INSPECTION"}, "96 sleeves": {"pass": true, "observed": 96}, "96 cell caps": {"pass": true, "observed": 96}, "unique IDs": {"pass": true, "observed": 96}, "21700 diameter and height": {"pass": true, "observed": [[0.020999999716877937, 0.020999999716877937, 0.07000000029802322]]}, "module distribution": {"pass": true, "observed": [24, 24, 24, 24]}, "32 hex bolts": {"pass": true, "observed": 32}, "normal restored": {"pass": true, "observed": true}, "materials exist": {"pass": true, "observed": true}, "camera and lighting": {"pass": true, "observed": [["Key broad studio", "AREA"], ["Cool fill", "AREA"], ["Rim overhead", "AREA"]]}, "resolution and samples": {"pass": true, "observed": [640, 640, 32]}}
+Blender 4.3.2
+
+Blender quit
