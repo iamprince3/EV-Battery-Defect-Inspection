@@ -50,3 +50,16 @@ For geometry-only validation use `--num-images 50 --validate-only`. The script s
 ## Limitations and distribution
 
 No 1,000-image generation, physical battery defect, YOLO training, model accuracy, GPU performance or safety validation is asserted. The native binary scene is held privately because it retains internal workspace references; the exact standalone source generator regenerates the reference scene without redistribution of that binary. The original unmodified images and annotation labels are supplied. No protected third-party media, software binaries, credentials or source paths included. No new open-source license is asserted in this proposal.
+
+
+## Additional native dataset evidence
+
+The four other actual synthetic Cycles samples have independently checked YOLO annotation overlays. These are generated images, not actual battery photographs or detector predictions; training images stay separate and unmodified in `dataset/images/`.
+
+| Sample 1 | Sample 2 |
+|---|---|
+| ![Native rendered sample 1 and annotation QA](media/qa/battery_000001_QA.png) | ![Native rendered sample 2 and annotation QA](media/qa/battery_000002_QA.png) |
+| Sample 3 | Sample 4 |
+| ![Native rendered sample 3 and annotation QA](media/qa/battery_000003_QA.png) | ![Native rendered sample 4 and annotation QA](media/qa/battery_000004_QA.png) |
+
+**Exact source:** [procedural Blender generator](source/EV_Battery_YOLOv8.py) · [dataset verification](source/verify_dataset.py) · [native reopen verification](source/verify_native.py). Original source, images and previously published numerical results are unchanged. No detector training, GPU timing or physical battery validation is claimed.
